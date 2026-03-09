@@ -1,0 +1,22 @@
+h1{
+    color: aqua;
+    text-align: center;
+}
+body{
+    background-color: cornflowerblue;
+    font-size: 20pt;
+}
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: aquamarine;
+}
+p{
+    font-size: 18pt;
+    text-align: left;
+}
+strong{
+    color: brown;
+}
+em{
+    color: rgb(5, 5, 105);
+}
